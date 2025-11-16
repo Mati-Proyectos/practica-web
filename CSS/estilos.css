@@ -1,0 +1,13 @@
+* body{
+    color:rgb(0, 255, 85);
+    font-size: 16px;
+}
+/*El asterisco hara que ese cambio se aplique para todo el texto,es como un universal*/
+h2{
+ color: red;   
+}
+/*Tambien se pueden especificar campos mas especificos*/
+header h1{
+  color:blue;  
+}
+/*¨Y se puede especificar dentro de la especificacion*/

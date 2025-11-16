@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+</head>
+
+<body>
+    <h1>Prueba de formulario</h1>
+    <section class="information-section form-section">
+        <h2> Formulario chiquito </h2>
+
+        <form action="contacto.html" method="get" autocomplete="off" id="register-form">
+
+            <div>
+                <label for="nombre">Nombre :
+                    <input type="text" name=="nombre" id="nombre" placeholder="Matias Moyano">
+                </label>
+            </div>
+
+            <div>
+                <label for="contraseña">Contraseña :
+                    <input type="password" name="contra" id="contraseña">
+                </label>
+            </div>
+            <!-- La etiqueta label es un campo que vuelve clickeable las cosas-->
+            <div>
+                <label for="Pais"> Pais: </label>
+                <select name="nombre" id="Pais">
+                    <option disabled selected>Seleccione un pais</option>
+                    <!-- Disabled le dice que no sera seleccionable,selected lo pone primero del todo para
+                    que se vea -->
+                    <option value="Argentina">Argentina</option>
+                    <option value="Brasil">Brasil</option>
+                    <option value="Chile">Chile</option>
+                </select>
+            </div>
+
+            <div> <label for="cumple">
+                    Fecha de Nacimiento:
+                    <input type="date" name="cumple" id="birthdate">
+                </label></div>
+            <div>
+                <h5>Ingrese su genero : </h5>
+                <label for="Hombre">Hombre</label>
+                <input type="radio" name="Genero" id="Genero" value="hombre">
+                <label for="Mujer">Mujer</label>
+                <input type="radio" name="Genero" id="Genero" value="Mujer">
+                <label for="No Binario">No Binario</label>
+                <input type="radio" name="Genero" id="Genero" value="No Binario">
+
+            </div>  
+              <button type="submit">
+                Enviar Formulario
+                </button>
+                <button type="reset">Borrar</button>
+            </form>
+            <!-- 
+            </div>
+            ATRIBUTO FORM MEJORA DE HTML, QUE PERMITE ENVIAR EL FORMULARIO
+                   <div><button type="submit" form = "form">
+                    Enviar
+                </button></div> -->
+
+
+        </form>
+
+
+    </section>
+
+
+</body>
+
+</html>
